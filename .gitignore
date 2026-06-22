@@ -1,0 +1,14 @@
+dataset/
+data/
+*.csv
+*.zip
+
+*.ipynb
+test/
+experiment/
+
+__pycache__/
+*.log
+.env
+.venv/
+
